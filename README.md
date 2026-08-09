@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/Aishkash">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=986&text=Hello!%20I'm%20Aishwarya%20kashyap" alt="Hello! I&#39;m Aishwarya kashyap" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=986&text=Hello!%20I'm%20Aishwarya%20Kashyap" alt="Hello! I&#39;m Aishwarya kashyap" />
   </a>
 </p>
 
